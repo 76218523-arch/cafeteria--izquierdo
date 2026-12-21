@@ -1,6 +1,9 @@
 # LA CARTA DEL CAFÉ
 # Para cambiar un precio, cambia solo el número que está después de "precio:".
 # Usa punto para los céntimos (5.50). No escribas S/, la página lo pone sola.
+# LA CARTA DEL CAFÉ
+# Para cambiar un precio, cambia solo el número que está después de "precio:".
+# Usa punto para los céntimos (5.50). No escribas S/, la página lo pone sola.
 
 - nombre: Café pasado
   detalle: Del Alto Mayo, pasado al momento
@@ -12,10 +15,10 @@
 
 - nombre: Humita
   detalle: De choclo tierno, dulce o salada
-  precio: 4.00   
-  
- - nombre: Tamales
-  detalle: De maiz con relleno de pollo
+  precio: 4.00
+
+- nombre: Tamales
+  detalle: De maíz con relleno de pollo
   precio: 2.00
 
 
