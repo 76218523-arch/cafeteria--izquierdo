@@ -29,6 +29,15 @@ const carta = await getCollection('carta');
 		<ul class="mt-4 divide-y divide-cafe/15">
 			{carta.map((producto) => <Producto {...producto.data} />)}
 		</ul>
+		<section class="mt-10 rounded-2xl border border-cafe/20 bg-[#fff8ed] p-6" aria-labelledby="historial-precios">
+			<h2 id="historial-precios" class="text-2xl font-extrabold text-cafe">Historial de cambios</h2>
+			<ul class="mt-3 space-y-2 text-base text-noche">
+				<li class="flex flex-wrap items-center gap-2">
+					<time datetime="2026-12-31" class="font-semibold">31/12/2026</time>
+					<span>Capuchino: <span class="text-red-700 line-through">S/ 8.00</span> → <span class="font-bold text-green-700">S/ 8.50</span>.</span>
+				</li>
+			</ul>
+		</section>
 		<div class="mt-10">
 			<BotonWhatsapp numero={cafe.whatsapp} />
 		</div>
